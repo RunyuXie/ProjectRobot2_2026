@@ -26,8 +26,8 @@ The project is delivered in three time-boxed sprints over seven working days.
 
 | Task | Story | Points |
 |------|-------|--------|
-| Capture training face images (two people) | US-03 | 2 |
-| Train the LBPH face recogniser | US-04 | 3 |
+| Register one reference photo per person | US-03 | 2 |
+| Compute face embeddings (SFace) | US-04 | 3 |
 | Link each recognised face to a number | US-05 | 2 |
 
 ### Sprint 3 (2 days) — Protect face data
