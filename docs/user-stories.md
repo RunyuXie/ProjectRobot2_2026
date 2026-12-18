@@ -41,10 +41,9 @@ that the robot can display output.
 ### Epic E2 — Face recognition
 
 **US-03**
-As a developer, I want to capture training images of faces so that the
-recogniser can learn to identify people.
-*Acceptance criteria:* at least 20 grayscale face images captured for each of
-two people.
+As a developer, I want to register a reference photo for each person so that
+the recogniser can identify people.
+*Acceptance criteria:* one clear, front-facing reference photo per person.
 *Story points:* 2 — *Priority:* High
 
 **US-04**
@@ -75,7 +74,7 @@ rather than the raw image bytes.
 |------|----|-------|-------------------|--------|
 | 1 | US-01 | Build the robot | Must have | 2 |
 | 2 | US-02 | Show numbers on LED | Must have | 1 |
-| 3 | US-03 | Capture face images | Must have | 2 |
+| 3 | US-03 | Register reference faces | Must have | 2 |
 | 4 | US-04 | Recognise faces | Must have | 3 |
 | 5 | US-05 | Link face to number | Should have | 2 |
 | 6 | US-06 | Hash face data | Must have | 1 |
