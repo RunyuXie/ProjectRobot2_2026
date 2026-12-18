@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+# Local biometric data (never commit face data)
+references/
+dataset/
+
+# Old recogniser artifacts
+trainer.yml
+labels.txt
